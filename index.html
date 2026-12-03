@@ -36,7 +36,7 @@ input,select{font:inherit;width:100%;padding:12px;border-radius:12px;border:1px 
 .opp .card.back::after{font-size:13px}
 .card.face{background:var(--card);color:#1d2433;border:2px solid #d8cfb8;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .card.face .cv{position:absolute;top:2px;inset-inline-start:4px;font-size:12px}
-.card.face .ci{font-size:26px;line-height:1}
+.card.face .ci{font-size:26px;line-height:1;white-space:nowrap}
 .card.face .cn{font-style:normal;font-size:9px;margin-top:2px;font-weight:700}
 .card.face.sp{background:linear-gradient(160deg,#fff4d6,#ffe0a0)}
 .big .card{width:76px;height:106px;border-radius:12px}
@@ -46,7 +46,7 @@ input,select{font:inherit;width:100%;padding:12px;border-radius:12px;border:1px 
 .hand .card.face .ci{font-size:34px}.hand .card.face .cn{font-size:11px}
 .hand .card.back::after{font-size:28px}
 .card.face.skg{background:linear-gradient(160deg,#d9f7dd,#8fe0a0)}.card.face.skr{background:linear-gradient(160deg,#ffd9de,#f0627a)}
-.card.face .cn{text-align:center;line-height:1.1;padding:0 2px}
+.card.face .cn{font-size:8px;text-align:center;line-height:1.1;padding:0 2px}
 .tap{outline:3px dashed var(--teal);outline-offset:2px;cursor:pointer;animation:pulse 1.2s infinite}
 .chosen{outline:3px solid var(--gold);outline-offset:2px}
 @keyframes pulse{50%{outline-color:#2dd4bf55}}
@@ -87,11 +87,11 @@ round:'جولة',of:'من',you:'أنت',deck:'الكومة',disc:'المكشوف
 draw:'اسحب من الكومة',takedisc:'خد المكشوفة',match:'مطابقة',bank:'Geem!',
 pickTake:'اختار ورقة من ورقك تبدلها بالمكشوفة',pickMatch:'اختار ورقة تظن إنها زي المكشوفة',pickKeep:'اختار ورقة من ورقك تبدلها',
 keep:'بدّل بواحدة من ورقك',throwIt:'ارمي الورقة',cancel:'إلغاء',skip:'تخطى القوة',confirm:'تأكيد',
-p_eye:'اختار ورقة من ورقك وشوفها',p_gift1:'اختار ورقة من ورقك تديها',p_gift2:'دلوقتي اختار اللاعب اللي هتديله (اضغط أي ورقة من ورقه)',giftOpt:'الهدية (-١)',giftPow:'بقدرتها (تدي ورقة لحد)',giftVal:'بقيمتها بس',sweepEach:'ورقة من كل لاعب',sweepSelf:'ورقتين من عندي',p_sweepSelf:'اختار ورقتين من ورقك',skullOpt:'اللعنة (الجمجمة الحمرا)',skPen:'تفضل في اللعب (٢٥ نقطة)',skRem:'تتشال من اللعب',p_spy:'اختار ورقة من ورق حد تاني وشوفها',p_swap1:'اختار ورقة من ورقك',p_swap2:'دلوقتي اختار ورقة من ورق حد تاني للتبديل',p_sweep:'اختار ورقة من كل لاعب',p_burn:'اختار ورقة من ورقك تتخلص منها',
+p_eye:'اختار ورقة من ورقك وشوفها',p_gift1:'اختار ورقة من ورقك تديها',p_gift2:'دلوقتي اختار اللاعب اللي هتديله (اضغط أي ورقة من ورقه)',giftOpt:'لبس غيرك (-١)',giftPow:'بقدرتها (تدي ورقة لحد)',giftVal:'بقيمتها بس',sweepEach:'ورقة من كل لاعب',sweepSelf:'ورقتين من عندي',p_sweepSelf:'اختار ورقتين من ورقك',skullOpt:'الجمجمة الحمراء',skPen:'تفضل في اللعب (٢٥ نقطة)',skRem:'تتشال من اللعب',p_spy:'اختار ورقة من ورق حد تاني وشوفها',p_swap1:'اختار ورقة من ورقك',p_swap2:'دلوقتي اختار ورقة من ورق حد تاني للتبديل',p_sweep:'اختار ورقة من كل لاعب',p_burn:'اختار ورقة من ورقك تتخلص منها',
 gotit:'حفظت',peekInit:'احفظ الورقتين دول (أول صفين)',peekWait:'مستني الباقي...',peekOther:'الورقة اللي شفتها',card:'ورقة',pos:'رقم',
 reveal:'كشف الأوراق',total:'المجموع',score:'النتيجة',next:'الجولة الجاية',newgame:'لعبة جديدة',winner:'الفائز',failed:'قال Geem وغلط (مجموعه اتضاعف)',called:'قال Geem',
 wait:'مستني',cards:'ورقة',
-l_draw:'سحب ورقة',l_take:'خد المكشوفة وبدّل',l_keep:'بدّل ورقته',l_throw:'رمى ورقة',l_match:'طابق وتخلص من ورقة',l_matchfail:'طابق غلط وخد الورقتين',l_bank:'قال Geem! آخر لفة',l_eye:'شاف ورقته',l_spy:'شاف ورقة حد',l_swap:'بدّل ورقتين',l_sweep:'استخدم اللفّة',l_burn:'حرق ورقة',l_curse:'رمى اللعنة وسحب ورقة غصب عنه',l_gift:'ادّى ورقة لحد',l_left:'خرج',l_back:'رجع',
+l_draw:'سحب ورقة',l_take:'خد المكشوفة وبدّل',l_keep:'بدّل ورقته',l_throw:'رمى ورقة',l_match:'طابق وتخلص من ورقة',l_matchfail:'طابق غلط وخد الورقتين',l_bank:'قال Geem! آخر لفة',l_eye:'شاف ورقته',l_spy:'شاف ورقة حد',l_swap:'بدّل ورقتين',l_sweep:'استخدم اللفّة',l_burn:'حرق ورقة',l_curse:'رمى الجمجمة الحمراء وسحب ورقة',l_gift:'ادّى ورقة لحد',l_left:'خرج',l_back:'رجع',
 rulesHtml:`<h3>الهدف</h3><p>تخلص الجولة بأقل مجموع نقط في ورقك. الورق مقلوب ومحدش بيشوف ورقه إلا بالقدرات، فالذاكرة هي اللعبة.</p>
 <h3>البداية</h3><p>كل لاعب بياخد ٤ كروت مقلوبة. بتشوف أول ورقتين بس لحظة، احفظهم.</p>
 <h3>في دورك اختار حاجة واحدة</h3><ul>
@@ -100,14 +100,14 @@ rulesHtml:`<h3>الهدف</h3><p>تخلص الجولة بأقل مجموع نق�
 <li><b>مطابقة:</b> لو متأكد إن ورقة عندك نفس رقم المكشوفة، ارميها. لو غلطت، الورقتين (اللي رميتها والمكشوفة) بيترجعوا عندك قدامك وبتبقى عارفهم.</li>
 <li><b>Geem!:</b> لو حاسس إن مجموعك الأقل. مبتلعبش الدور ده، وكل لاعب يلعب دور أخير، وبعدين الكل يكشف. لو طلعت مش الأقل مجموعك بيتضاعف.</li></ul>
 <h3>القدرات (لما ترمي الورقة اللي سحبتها)</h3><ul>
-<li>👁 <b>العين (٦ و٧):</b> بص في ورقة من ورقك.</li>
-<li>🔍 <b>الجاسوس (٨ و٩):</b> بص في ورقة من ورق لاعب تاني.</li>
+<li><b>٧ و٨:</b> بص في ورقة من ورقك.</li>
+<li><b>٩ و١٠:</b> بص في ورقة من ورق خصم.</li>
 <li>🔄 <b>التبديل:</b> بدّل ورقة من ورقك بورقة من ورق لاعب تاني، الاتنين من غير ما تشوف.</li>
 <li>🌀 <b>اللفّة:</b> اختار: ورقة من كل لاعب، أو ورقتين من ورقك.</li>
 <li>🔥 <b>الحرق:</b> ارمي ورقة من ورقك مقلوبة من غير ما تشوفها، بتختفي من اللعب.</li>
-<li>🎁 <b>الهدية (-١):</b> شيل ورقة من عندك وادّيها للاعب تاني (لو المضيف سمح بقدرتها).</li>
-<li>💀 <b>اللعنة:</b> بتسحب ورقة عشوائية من غير ما تشوفها وتتضاف لورقك.</li></ul>
-<h3>النقط</h3><p>الأرقام بقيمتها (١ لـ٩). الفاضي (جمجمة خضرا) = ٠، اللعنة (جمجمة حمرا) = ٢٥، الهدية = -١، التقيلة = ٢٠. التبديل واللفّة والحرق = ١٠. الفاضي واللعنة بيتطابقوا مع بعض. القدرات بتشتغل بس لما ترمي ورقة سحبتها، ولو الورقة اتوزعت في الأول بتتحسب بقيمتها بس. النقط بتتجمع على الجولات والأقل في الآخر يكسب.</p>
+<li>🎁 <b>لبس غيرك (-١):</b> شيل ورقة من عندك وادّيها للاعب تاني (لو المضيف سمح بقدرتها).</li>
+<li>💀 <b>الجمجمة الحمراء:</b> بتسحب ورقة عشوائية من غير ما تشوفها وتتضاف لورقك.</li></ul>
+<h3>النقط</h3><p>الأرقام بقيمتها (١ لـ١٠). زيرو (الجمجمة الخضرا) = ٠، الجمجمة الحمراء = ٢٥، لبس غيرك = -١، +٢٠ = ٢٠. التبديل واللفّة والحرق = ١٠. زيرو والجمجمة الحمراء بيتطابقوا مع بعض. القدرات بتشتغل بس لما ترمي ورقة سحبتها، ولو الورقة اتوزعت في الأول بتتحسب بقيمتها بس. النقط بتتجمع على الجولات والأقل في الآخر يكسب.</p>
 <h3>الروم</h3><p>اضغط "إنشاء روم" وابعت اللينك (والباسورد لو حطيته). المضيف يختار عدد الجولات ومصير الجمجمة الحمرا قبل البداية. "لعب سريع" بيدخلك روم عامة تلقائي.</p>`
 },
 en:{sub:'A card game for friends, 3 to 12 players',name:'Your name',yourname:'Enter your name',create:'Create room',quick:'Quick play',join:'Join with room code',code:'Room code',pw:'Password (optional)',pwq:'This room has a password',enter:'Enter',back:'Back',rules:'How to play',
@@ -117,11 +117,11 @@ round:'Round',of:'of',you:'You',deck:'Deck',disc:'Discard',yourturn:'Your turn',
 draw:'Draw from deck',takedisc:'Take discard',match:'Match',bank:'Geem!',
 pickTake:'Pick one of your cards to swap with the discard',pickMatch:'Pick a card you think matches the discard',pickKeep:'Pick one of your cards to replace',
 keep:'Swap with one of my cards',throwIt:'Discard it',cancel:'Cancel',skip:'Skip power',confirm:'Confirm',
-p_eye:'Pick one of your cards to look at',p_gift1:'Pick one of your cards to give away',p_gift2:'Now pick the player to give it to (tap any of their cards)',giftOpt:'Gift (-1)',giftPow:'With its power (give a card away)',giftVal:'Value only',sweepEach:'One card from each player',sweepSelf:'Two of my own cards',p_sweepSelf:'Pick two of your cards',skullOpt:'Curse (red skull)',skPen:'In the deck (25 points)',skRem:'Removed from the game',p_spy:'Pick another player\'s card to look at',p_swap1:'Pick one of your cards',p_swap2:'Now pick another player\'s card to swap with',p_sweep:'Pick one card from each player',p_burn:'Pick one of your cards to get rid of',
+p_eye:'Pick one of your cards to look at',p_gift1:'Pick one of your cards to give away',p_gift2:'Now pick the player to give it to (tap any of their cards)',giftOpt:'Hand-me-down (-1)',giftPow:'With its power (give a card away)',giftVal:'Value only',sweepEach:'One card from each player',sweepSelf:'Two of my own cards',p_sweepSelf:'Pick two of your cards',skullOpt:'Red skull',skPen:'In the deck (25 points)',skRem:'Removed from the game',p_spy:'Pick another player\'s card to look at',p_swap1:'Pick one of your cards',p_swap2:'Now pick another player\'s card to swap with',p_sweep:'Pick one card from each player',p_burn:'Pick one of your cards to get rid of',
 gotit:'Got it',peekInit:'Memorize these two cards (first row)',peekWait:'Waiting for the others...',peekOther:'Card you looked at',card:'Card',pos:'No.',
 reveal:'Reveal',total:'Total',score:'Score',next:'Next round',newgame:'New game',winner:'Winner',failed:'called Geem and was wrong (total doubled)',called:'called Geem',
 wait:'Waiting for',cards:'cards',
-l_draw:'drew a card',l_take:'took the discard and swapped',l_keep:'swapped a card',l_throw:'discarded a card',l_match:'matched and got rid of a card',l_matchfail:'matched wrong and took both cards',l_bank:'called Geem! Last turns',l_eye:'looked at own card',l_spy:'looked at a card',l_swap:'swapped two cards',l_sweep:'used Sweep',l_burn:'burned a card',l_curse:'threw the Curse and drew a blind card',l_gift:'gave a card away',l_left:'left',l_back:'is back',
+l_draw:'drew a card',l_take:'took the discard and swapped',l_keep:'swapped a card',l_throw:'discarded a card',l_match:'matched and got rid of a card',l_matchfail:'matched wrong and took both cards',l_bank:'called Geem! Last turns',l_eye:'looked at own card',l_spy:'looked at a card',l_swap:'swapped two cards',l_sweep:'used Sweep',l_burn:'burned a card',l_curse:'threw the red skull and drew a blind card',l_gift:'gave a card away',l_left:'left',l_back:'is back',
 rulesHtml:`<h3>Goal</h3><p>End the round with the lowest card total. Cards are face down and you only see them through powers, so memory is the game.</p>
 <h3>Start</h3><p>Everyone gets 4 face-down cards. You peek at the first two for a moment. Remember them.</p>
 <h3>On your turn pick one</h3><ul>
@@ -130,30 +130,30 @@ rulesHtml:`<h3>Goal</h3><p>End the round with the lowest card total. Cards are f
 <li><b>Match:</b> if you are sure a card of yours has the same rank as the discard, throw it out. If you are wrong, both cards (yours and the discard) come back to your hand and you know them.</li>
 <li><b>Geem!:</b> when you think you have the lowest total. You skip this turn, everyone else gets one last turn, then all cards are revealed. If you are not the lowest, your total is doubled.</li></ul>
 <h3>Powers (when you discard the card you drew)</h3><ul>
-<li><b>6 and 7:</b> look at one of your cards.</li>
-<li><b>8 and 9:</b> look at one card of another player.</li>
+<li><b>7 and 8:</b> look at one of your cards.</li>
+<li><b>9 and 10:</b> look at one card of an opponent.</li>
 <li>🔄 <b>Swap:</b> swap one of your cards with another player's, both unseen.</li>
 <li>🌀 <b>Sweep:</b> choose: one card from every player, or two of your own.</li>
 <li>🔥 <b>Burn:</b> throw away one of your cards face down, unseen. It leaves the game.</li>
-<li>🎁 <b>Gift (-1):</b> give one of your cards to another player (if the host allows its power).</li>
-<li>💀 <b>Curse:</b> you draw a random card unseen and add it to your hand.</li></ul>
-<h3>Scoring</h3><p>Numbers are worth their value (1-9). Blank (green skull) = 0, Curse (red skull) = 25, Gift = -1, Heavy = 20. Swap, Sweep and Burn = 10. Blank and Curse match each other. Powers only work when you throw a card you drew; cards dealt at the start count by value only. Points add up over rounds and the lowest total wins.</p>
+<li>🎁 <b>Hand-me-down (-1):</b> give one of your cards to another player (if the host allows its power).</li>
+<li>💀 <b>Red skull:</b> you draw a random card unseen and add it to your hand.</li></ul>
+<h3>Scoring</h3><p>Numbers are worth their value (1-10). Zero (green skull) = 0, red skull = 25, Hand-me-down = -1, +20 = 20. Swap, Sweep and Burn = 10. Zero and the red skull match each other. Powers only work when you throw a card you drew; cards dealt at the start count by value only. Points add up over rounds and the lowest total wins.</p>
 <h3>Rooms</h3><p>Press "Create room" and send the link (and the password if any). The host picks the number of rounds and what happens to the red skull before starting. "Quick play" joins an open public room automatically.</p>`
 }
 };
 const t=k=>T[lang][k]||k;
 const META={
-'1':{ic:'1'},'2':{ic:'2'},'3':{ic:'3'},'4':{ic:'4'},'5':{ic:'5'},
-'6':{ic:'6',pw:'eye'},'7':{ic:'7',pw:'eye'},'8':{ic:'8',pw:'spy'},'9':{ic:'9',pw:'spy'},
-gskull:{ic:'💀',sk:'g',n:{ar:'الفاضي',en:'Blank'}},rskull:{ic:'💀',sk:'r',n:{ar:'اللعنة',en:'Curse'},pw:'curse'},
-gift:{ic:'🎁',sp:1,pw:'gift',n:{ar:'الهدية',en:'Gift'}},plus20:{ic:'20',n:{ar:'تقيلة',en:'Heavy'}},
+'1':{ic:'1'},'2':{ic:'2'},'3':{ic:'3'},'4':{ic:'4'},'5':{ic:'5'},'6':{ic:'6'},
+'7':{ic:'7',pw:'eye',h:{ar:'بص في ورقك',en:'peek own'}},'8':{ic:'8',pw:'eye',h:{ar:'بص في ورقك',en:'peek own'}},
+'9':{ic:'9',pw:'spy',h:{ar:'بص في ورقة خصم',en:'peek enemy'}},'10':{ic:'10',pw:'spy',h:{ar:'بص في ورقة خصم',en:'peek enemy'}},
+gskull:{ic:'💀',sk:'g',n:{ar:'زيرو',en:'Zero'}},rskull:{ic:'💀',sk:'r',n:{ar:'جمجمة حمراء',en:'Red skull'},pw:'curse'},
+gift:{ic:'🎁',sp:1,pw:'gift',n:{ar:'لبس غيرك',en:'Hand-me-down'}},plus20:{ic:'20',n:{ar:'+٢٠',en:'+20'}},
 swap:{ic:'🔄',sp:1,pw:'swap',n:{ar:'التبديل',en:'Swap'}},sweep:{ic:'🌀',sp:1,pw:'sweep',n:{ar:'اللفّة',en:'Sweep'}},burn:{ic:'🔥',sp:1,pw:'burn',n:{ar:'الحرق',en:'Burn'}}};
-const POW={eye:{ar:'العين',en:'Eye'},spy:{ar:'الجاسوس',en:'Spy'}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 
 // ---------- card rendering
-function face(c,extra=''){const m=META[c.r];const nm=m.n?m.n[lang]:(m.pw?POW[m.pw][lang]:'');return `<div class="card face ${m.sp?'sp':''} ${m.sk?'sk'+m.sk:''} ${extra}"><b class="cv">${c.v}</b><span class="ci">${m.ic}</span><i class="cn">${nm}</i></div>`}
+function face(c,extra=''){const m=META[c.r];const nm=m.n?m.n[lang]:(m.h?m.h[lang]:'');return `<div class="card face ${m.sp?'sp':''} ${m.sk?'sk'+m.sk:''} ${extra}"><b class="cv">${c.v}</b><span class="ci">${m.ic}</span><i class="cn">${nm}</i></div>`}
 function back(extra='',attrs='',pos=''){return `<div class="card back ${extra}" ${attrs}>${pos?`<span class="pos">${pos}</span>`:''}</div>`}
 
 // ---------- state
@@ -166,12 +166,9 @@ function rnd(n){const a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let s='';for(let i=0;
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 // ---------- HOST LOGIC
-function makeDeck(n,skull){const sets=n<=8?1:2;const d=[];let id=1;
- for(let k=0;k<sets;k++){for(let r=1;r<=9;r++)for(let i=0;i<4;i++)d.push({id:id++,r:String(r),v:r});
- for(let i=0;i<4;i++)d.push({id:id++,r:'gskull',v:0});
- if(skull!=='remove')for(let i=0;i<2;i++)d.push({id:id++,r:'rskull',v:25});
- for(let i=0;i<2;i++){d.push({id:id++,r:'gift',v:-1});d.push({id:id++,r:'plus20',v:20})}
- ['swap','sweep','burn'].forEach(r=>{for(let i=0;i<4;i++)d.push({id:id++,r,v:10})})}
+function makeDeck(n,skull){const d=[];let id=1;const add=(r,v,c)=>{for(let i=0;i<c;i++)d.push({id:id++,r,v})};
+ for(let r=1;r<=10;r++)add(String(r),r,4);
+ add('gskull',0,8);if(skull!=='remove')add('rskull',25,4);add('gift',-1,2);add('swap',10,8);add('burn',10,4);add('sweep',10,4);add('plus20',20,8);
  return shuffle(d)}
 const eq=r=>(r==='gskull'||r==='rskull')?'skull':r;
 function newG(roomCode,pw,quick){return {room:roomCode,pw,quick,phase:'lobby',players:[],pc:1,deck:[],discard:[],turn:0,drawn:null,step:'start',pending:null,bank:null,round:0,rounds:3,skull:'penalty',gift:'power',log:[],ready:{},result:null,last:false}}
