@@ -2,7 +2,7 @@ import base, { Room as BaseRoom } from './worker.js';
 
 // The game client is a static asset on the geem-client worker; the root of this domain redirects to it,
 // keeping the query string so invite links like /?r=CODE still open the room.
-const CLIENT = 'https://geem-play3.geemgame.workers.dev/1-index';
+const CLIENT = 'https://geem-play4.geemgame.workers.dev/1-index';
 
 const BOT_NAMES = ['نور', 'سيف', 'ميرو', 'فاروق', 'ليلى', 'زياد', 'هبة', 'كريم'];
 const LEVELS = ['easy', 'medium', 'hard'];
