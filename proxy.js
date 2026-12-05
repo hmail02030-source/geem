@@ -83,8 +83,7 @@ class Room extends BaseRoom {
   knownVals(p) { const k = p.knows || {}; return p.hand.map(c => (c.id in k ? k[c.id] : null)); }
 
   est(p) {
-    const guess = p.level === 'hard' ? 6 : 5;
-    return this.knownVals(p).reduce((a, v) => a + (v == null ? guess : v), 0);
+    return this.knownVals(p).reduce((a, v) => a + (v == null ? 5.5 : v), 0);
   }
 
   pickSwapOut(p) {
@@ -103,11 +102,13 @@ class Room extends BaseRoom {
     const s = this.s;
     if (s.step === 'start') {
       if (!s.bank && (p.turns || 0) >= 4) {
-        const e = this.est(p), lv = p.level;
-        const want = lv === 'hard' ? (e <= 8 && Math.random() < 0.7)
-          : lv === 'medium' ? (e <= 11 && Math.random() < 0.45)
-            : (e <= 7 && Math.random() < 0.12);
-        if (want) { this.act(p.id, { a: 'bank' }); return; }
+        const t = p.turns || 0, e = this.est(p), lv = p.level;
+        const lf = lv === 'hard' ? 0.8 : lv === 'medium' ? 0.5 : 0.25;
+        let chance = Math.min(0.9, Math.max(0, (t - 4) / 12) * lf);
+        if (e <= 12) chance = Math.min(0.95, chance + 0.35);
+        else if (e <= 18) chance = Math.min(0.9, chance + 0.15);
+        if (t >= 16) chance = Math.max(chance, lv === 'easy' ? 0.5 : 0.85);
+        if (Math.random() < chance) { this.act(p.id, { a: 'bank' }); return; }
       }
       this.act(p.id, { a: 'draw' });
       return;
