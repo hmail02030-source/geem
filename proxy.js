@@ -103,11 +103,11 @@ class Room extends BaseRoom {
     if (s.step === 'start') {
       if (!s.bank && (p.turns || 0) >= 4) {
         const t = p.turns || 0, e = this.est(p), lv = p.level;
-        const lf = lv === 'hard' ? 0.8 : lv === 'medium' ? 0.5 : 0.25;
-        let chance = Math.min(0.9, Math.max(0, (t - 4) / 12) * lf);
-        if (e <= 12) chance = Math.min(0.95, chance + 0.35);
-        else if (e <= 18) chance = Math.min(0.9, chance + 0.15);
-        if (t >= 16) chance = Math.max(chance, lv === 'easy' ? 0.5 : 0.85);
+        const lf = lv === 'hard' ? 0.85 : lv === 'medium' ? 0.6 : 0.35;
+        let chance = Math.min(0.95, Math.max(0, (t - 3) / 8) * lf);
+        if (e <= 12) chance = Math.min(0.97, chance + 0.4);
+        else if (e <= 18) chance = Math.min(0.95, chance + 0.2);
+        if (t >= 10) chance = Math.max(chance, lv === 'easy' ? 0.55 : 0.8);
         if (Math.random() < chance) { this.act(p.id, { a: 'bank' }); return; }
       }
       this.act(p.id, { a: 'draw' });
